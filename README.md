@@ -1,16 +1,31 @@
 # campus-GPS-DL
-Introduction to Deep Learning final project
 
-## TODO
-1. Basic infrastructure
-  1. ~700 images for input
-    - Take pictures under the buildings where there is a problematic GPS signal and add coordinates artificially afterwards
-  2. Create a database
-  3. Translate the images to vectors and add to database
-    - Need to make sure we can know to process angled pictures
-  4. Add an output processing (report)
-    - Calculate loss
-    - Calculate the success rate
-2. We want to build and choose a classification model
- - Take known points (could be from the data), and create triangular spaces between them for the classification
-4. Create a regression model to calculate the coordinates 
+## Project roadmap
+
+### 1. Data collection and infrastructure
+
+- [ ] Collect approximately 700 photos, including views of the same location from different angles.
+
+- [ ] including pictures with varying amounts of disturbances (people, etc..)
+
+- [ ] Create a database to store the photos and their coordinates.
+
+- [ ] Convert each photo into a feature vector and store it alongside the corresponding photo.
+
+- [ ] Generate an evaluation report showing model loss, distance error in meters, and the percentage of predictions within a chosen distance of the true location.
+
+### 2. Triangle classification
+
+- [ ] Select reference points with known coordinates, potentially from the training data.
+
+- [ ] Connect the reference points to form triangular regions and assign each triangle a class label.
+
+- [ ] Use each photo's coordinates to determine its triangle label.
+
+### 3. Coordinate regression
+
+- [ ] Train a regression model to estimate the camera's coordinates from the photo's feature vector and its triangle label.
+
+- [ ] Evaluate the full pipeline on held-out photos using the classifier's predicted triangle.
+
+- [ ] Compare localization errors across camera angles to see how viewpoint affects accuracy.
