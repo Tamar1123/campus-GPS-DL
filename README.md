@@ -11,8 +11,6 @@ Introduction to Deep Learning final project
   4. Add an output processing (report)
     - Calculate loss
     - Calculate the success rate
-2. We want to build and choose a categorization model
-3. Create a regression model to calculate the coordinates 
-Ideas so far for classification
-  1. Split the area to smaller subareas and classify each
-  2. Take known points (could be from the data), and create triangular spaces between them for the classification
+2. We want to build and choose a classification model
+ - Take known points (could be from the data), and create triangular spaces between them for the classification
+4. Create a regression model to calculate the coordinates 
