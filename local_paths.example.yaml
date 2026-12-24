@@ -1,0 +1,6 @@
+# Copy to local_paths.yaml (ignored by Git) if your photo folders are not one flat folder.
+# With one flat folder (like "raw photos" on Drive) you don't need this file: use --raw.
+raw_roots:            # each root holds folders named like the session IDs
+  - ../images/train/confirmed
+folders:              # sessions whose folder has another name or place
+  1216_PH1_FW_07_opt: ../images/train/optional/1216_PH1_FW_07

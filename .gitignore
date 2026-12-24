@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Campus Image-to-GPS ---
+# The repo is public and photos must never be shared with other teams: keep them on Drive.
+/data/
+/runs/
+/local_paths.yaml
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.heic
+*.HEIC
+*.png
+*.PNG

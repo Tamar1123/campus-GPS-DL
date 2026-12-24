@@ -1,0 +1,9 @@
+# Tested with: Python 3.14, torch 2.11, numpy 2.4, pandas 2.3, Pillow 12.2, matplotlib 3.10, PyYAML 6.0
+# Exact versions will be pinned after we check which PyTorch build still supports the cluster's GTX 1080 Ti.
+torch>=2.2
+numpy>=1.26
+pandas>=2.1
+Pillow>=10.0
+matplotlib>=3.8
+PyYAML>=6.0
+pytest>=8.0

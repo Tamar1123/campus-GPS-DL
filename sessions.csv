@@ -1,0 +1,12 @@
+session_id,split,notes
+1215_PH1_ST_01,train,West day stations (part 1)
+1216_PH1_ST_01,train,West day stations (part 2)
+1216_PH1_FW_07,val,Free walk day: Middle + East
+1217_PH2_FW_11,val,Free walk night
+1218_PH2_FW_08,test,Free walk day
+1217_PH1_FW_10,test,Free walk night
+1216_PH1_FW_07_opt,train_optional,Other half of the slot 07 walk; off by default
+1217_PH1_PSG_13,passage,Passage GPS check night; never for training or model choice
+1217_PH2_PSG_14,passage,Passage GPS check night; never for training or model choice
+1218_PH1_PSG_13,passage,Passage GPS check day; never for training or model choice
+1218_PH2_PSG_14,passage,Passage GPS check day; never for training or model choice

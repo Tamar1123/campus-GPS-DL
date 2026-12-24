@@ -1,0 +1,23 @@
+{
+  "config": {
+    "name": "center",
+    "model": {
+      "type": "center"
+    },
+    "seed": 0,
+    "augmentation": [],
+    "data": {
+      "train_splits": [
+        "train"
+      ]
+    },
+    "postprocessing": {
+      "margin_m": 5.0
+    }
+  },
+  "fallback_xy": [
+    39.00031866564606,
+    1.7332058749554975
+  ],
+  "margin_m": 5.0
+}

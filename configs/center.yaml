@@ -1,0 +1,4 @@
+# The baseline: always answer the center of the training photos.
+name: center
+model:
+  type: center
