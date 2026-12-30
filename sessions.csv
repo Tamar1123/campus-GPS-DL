@@ -1,6 +1,12 @@
 session_id,split,notes
 1215_PH1_ST_01,train,West day stations (part 1)
 1216_PH1_ST_01,train,West day stations (part 2)
+1222_PH2_ST_02,train,Middle day stations and landmarks (iPhone; good-GPS photos only)
+1229_PH1_ST_02,train,Middle day stations (Poco; C07 C08 C11 C12 A11 A12 B10)
+1222_PH2_ST_15,train,West day landmarks (iPhone)
+1230_PH1_ST_18,train,East lane day stations
+1222_PH3_ST_03,train,East day stations and lane (Nothing 3a)
+1222_PH3_ST_06,train,East night stations (Nothing 3a; 4 L1 photos left out: GPS far from the pin)
 1216_PH1_FW_07,val,Free walk day: Middle + East
 1217_PH2_FW_11,val,Free walk night
 1218_PH2_FW_08,test,Free walk day
